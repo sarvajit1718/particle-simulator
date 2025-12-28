@@ -1,0 +1,7 @@
+{
+  "name": "The Spirit WebCam",
+  "description": "Interactive webcam experiment inspired by 'The Spirit'. Particles form a smoky, spiritual representation of the user driven by flow fields and hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
